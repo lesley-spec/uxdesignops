@@ -413,8 +413,8 @@ def body(meta, design, screen, prims, styles, product):
         "## Known gaps and conflicts",
         "",
         "- **No mobile breakpoint.** Styleguide V2 defines Desktop and Mobile values but not the width where one becomes the other. The shell chooses when to set `data-screen=\"mobile\"`. Open question for the design system owners.",
-        "- **Shell notes disagree on weight.** The Brand shell's `guidelines/styles.md` (lesley-spec/one-program-1, read 2026-12-01) says only weights 400 and 600 exist and there is no bold. Styleguide V2 text styles use Bold for Display Title, Header, Wizard Header, and some Reporting styles. This file follows Styleguide V2. The shell note looks out of date; unconfirmed.",
-        "- **Shells name tokens differently.** The Partner shell (`--space-8`, `--background-default`) and the Brand shell (`--spacing-sm`, `--text-base`) each have their own names. This file uses the Styleguide token names. No mapping from the shell names is included.",
+        "- **Shell notes disagree on weight.** The Brand shell (lesley-spec/ai-inplatform, `src/styles/theme.css`, read 2026-12-01) defines only two weights, 400 and 600. Styleguide V2 text styles use Bold for Display Title, Header, Wizard Header, and some Reporting styles. This file follows Styleguide V2. Unconfirmed which one the team wants.",
+        "- **Shells name tokens differently.** The Partner shell (`--space-8`, `--background-default`) and the Brand shell, lesley-spec/ai-inplatform (`--spacing-sm`, `--text-base`) each have their own names. This file uses the Styleguide token names. No mapping from the shell names is included.",
     ]
     if mism:
         out.append("- **Text style and Screen Size token differ:** " + ", ".join(f"{t['name']} ({t['size']} vs {t['size_desktop_token']})" for t in mism) + ".")

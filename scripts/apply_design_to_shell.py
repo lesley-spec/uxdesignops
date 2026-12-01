@@ -2,7 +2,7 @@
 """Put the VNext tokens and the product's DESIGN.md into a prototype shell.
 
   python3 scripts/apply_design_to_shell.py --product partner --target /path/to/PartnerUI-shell
-  python3 scripts/apply_design_to_shell.py --product brand   --target /path/to/one-program-1
+  python3 scripts/apply_design_to_shell.py --product brand   --target /path/to/ai-inplatform
 
 Copies:
   tokens.css            -> <target>/src/styles/vnext-tokens.css (or src/, or the root)

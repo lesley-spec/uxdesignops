@@ -41,11 +41,12 @@ async function resolve(v, modeId, depth = 0) {
 
 ```bash
 python3 scripts/apply_design_to_shell.py --product partner --target /path/to/PartnerUI-shell
-python3 scripts/apply_design_to_shell.py --product brand   --target /path/to/one-program-1
+python3 scripts/apply_design_to_shell.py --product brand   --target /path/to/ai-inplatform   # the Brand shell: https://github.com/lesley-spec/ai-inplatform
 ```
 
 It copies `tokens.css` and the product's `DESIGN.<product>.md` into the shell and
 prints the lines that wire them in. It does not edit the shell's own theme. Import
-`vnext-tokens.css` after the shell's theme so the Styleguide values win. A first
-check on 2026-12-01 found the Brand shell's dark theme differs from Styleguide V2
-for at least `text-default`, `text-subdued`, `text-interactive`, and `brand-red`.
+`vnext-tokens.css` after the shell's theme so the Styleguide values win. In the Brand shell (`ai-inplatform`), add `@import './vnext-tokens.css';` to
+`src/styles/index.css` after `theme.css`. The script was dry-run against it on
+2026-12-01; the shell has not been built with the tokens. Its dark theme was not
+compared to Styleguide V2 (an earlier check was on a different repo).

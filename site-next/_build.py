@@ -1618,7 +1618,7 @@ if _dm:
 <section class="section" id="shell">
   <h2>Use it in a shell</h2>
   <ol>
-    <li>Run <code>python3 scripts/apply_design_to_shell.py --product partner --target /path/to/PartnerUI-shell</code>. For Brand, use <code>--product brand</code> and the Brand shell folder.</li>
+    <li>Run <code>python3 scripts/apply_design_to_shell.py --product partner --target /path/to/PartnerUI-shell</code>. For Brand, use <code>--product brand</code> and the <a href="https://github.com/lesley-spec/ai-inplatform">ai-inplatform</a> folder (live at <a href="https://lesley-spec.github.io/ai-inplatform/">lesley-spec.github.io/ai-inplatform</a>).</li>
     <li>Import <code>vnext-tokens.css</code> once, after the shell's own theme, so the Styleguide values win where names match.</li>
     <li>Set <code>data-product="partner"</code> or <code>data-product="brand"</code> on the root element.</li>
     <li>Add <code>class="dark"</code> for dark mode and <code>data-screen="mobile"</code> for mobile values.</li>
