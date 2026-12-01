@@ -1,0 +1,2990 @@
+{
+ "meta": {
+  "figma_file": "Styleguide (V2)",
+  "figma_file_key": "Uwg1IvlTgvVA2IvX6WLxOd",
+  "figma_url": "https://www.figma.com/design/Uwg1IvlTgvVA2IvX6WLxOd/Styleguide--V2-",
+  "extracted": "2026-12-01",
+  "modes_used": [
+   "VNext Light",
+   "VNext Dark"
+  ],
+  "modes_excluded": [
+   "V2"
+  ],
+  "collections": {
+   "Design Tokens": 251,
+   "Screen Size": 49,
+   "Primitives (VNext)": 147
+  },
+  "collections_not_used": [
+   "Primitives (V2)"
+  ],
+  "note": "Read with the Figma Plugin API (read-only). Values are resolved through aliases. The V2 mode of Design Tokens is not used by decision of the library owner (2026-12-01)."
+ },
+ "design": [
+  [
+   "typography/font family/font-family",
+   "STRING",
+   "Sarabun",
+   "Sarabun"
+  ],
+  [
+   "typography/font family/font-family-html-code",
+   "STRING",
+   "Roboto Mono",
+   "Roboto Mono"
+  ],
+  [
+   "color/brand/brand-red",
+   "COLOR",
+   "#e81515",
+   "#e81515"
+  ],
+  [
+   "color/brand/brand-neutral",
+   "COLOR",
+   "#161414",
+   "#ffffff"
+  ],
+  [
+   "color/brand/brand-gray",
+   "COLOR",
+   "#e8dfd6",
+   "#e8dfd6"
+  ],
+  [
+   "color/background/background-default",
+   "COLOR",
+   "#ffffff",
+   "#18191d"
+  ],
+  [
+   "color/background/background-subdued",
+   "COLOR",
+   "#f9fbff",
+   "#25282f"
+  ],
+  [
+   "color/background/background-disabled",
+   "COLOR",
+   "#f0f1f3",
+   "#212329"
+  ],
+  [
+   "color/background/background-hover",
+   "COLOR",
+   "#edf1f9",
+   "#323742"
+  ],
+  [
+   "color/background/background-invert",
+   "COLOR",
+   "#25282f",
+   "#ffffff"
+  ],
+  [
+   "color/background/background-dimmed",
+   "COLOR",
+   "#f0f1f3",
+   "#2f3138"
+  ],
+  [
+   "color/background/background-overlay",
+   "COLOR",
+   "#00000033",
+   "#000000b2"
+  ],
+  [
+   "color/background/background-on-surface",
+   "COLOR",
+   "#ffffff",
+   "#212329"
+  ],
+  [
+   "color/background/social/background-x",
+   "COLOR",
+   "#000000",
+   "#000000"
+  ],
+  [
+   "color/background/social/background-facebook",
+   "COLOR",
+   "#1877f2",
+   "#1877f2"
+  ],
+  [
+   "color/background/social/background-youtube",
+   "COLOR",
+   "#f51c0d",
+   "#f51c0d"
+  ],
+  [
+   "color/background/social/background-twitch",
+   "COLOR",
+   "#9146ff",
+   "#9146ff"
+  ],
+  [
+   "color/background/social/background-tiktok",
+   "COLOR",
+   "#000000",
+   "#000000"
+  ],
+  [
+   "color/background/social/background-snapchat",
+   "COLOR",
+   "#fffc00",
+   "#fffc00"
+  ],
+  [
+   "color/background/social/background-pinterest",
+   "COLOR",
+   "#f0002a",
+   "#f0002a"
+  ],
+  [
+   "color/background/social/background-linkedin",
+   "COLOR",
+   "#2867b2",
+   "#2867b2"
+  ],
+  [
+   "color/background/social/background-whatsapp",
+   "COLOR",
+   "#25d366",
+   "#25d366"
+  ],
+  [
+   "color/background/social/background-line",
+   "COLOR",
+   "#06c755",
+   "#06c755"
+  ],
+  [
+   "color/background/social/background-wechat",
+   "COLOR",
+   "#7bb32e",
+   "#7bb32e"
+  ],
+  [
+   "color/background/social/background-bestbuy",
+   "COLOR",
+   "#0046be",
+   "#0046be"
+  ],
+  [
+   "color/border/border-default",
+   "COLOR",
+   "#e0e9f0",
+   "#323742"
+  ],
+  [
+   "color/border/border-interactive",
+   "COLOR",
+   "#8a959d",
+   "#606672"
+  ],
+  [
+   "color/border/border-subdued",
+   "COLOR",
+   "#e0e9f0",
+   "#323742"
+  ],
+  [
+   "color/border/border-active",
+   "COLOR",
+   "#1d66de",
+   "#1d66de"
+  ],
+  [
+   "color/border/border-hover",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/dropshadow-default",
+   "COLOR",
+   "#ffffff00",
+   "#ffffff00"
+  ],
+  [
+   "color/text/text-default",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/text/text-subdued",
+   "COLOR",
+   "#606672",
+   "#a7a7a7"
+  ],
+  [
+   "color/text/text-disabled",
+   "COLOR",
+   "#a7a7a7",
+   "#606672"
+  ],
+  [
+   "color/text/text-invert",
+   "COLOR",
+   "#ffffff",
+   "#25282f"
+  ],
+  [
+   "color/text/text-placeholder",
+   "COLOR",
+   "#a7a7a7",
+   "#606672"
+  ],
+  [
+   "color/text/text-interactive",
+   "COLOR",
+   "#1d66de",
+   "#9ac0ff"
+  ],
+  [
+   "color/icon/icon-default",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/icon/icon-subdued",
+   "COLOR",
+   "#606672",
+   "#a7a7a7"
+  ],
+  [
+   "color/icon/icon-disabled",
+   "COLOR",
+   "#a7a7a7",
+   "#606672"
+  ],
+  [
+   "color/icon/icon-invert",
+   "COLOR",
+   "#ffffff",
+   "#25282f"
+  ],
+  [
+   "color/icon/icon-invert-disabled",
+   "COLOR",
+   "#ffffff",
+   "#a7a7a7"
+  ],
+  [
+   "color/icon/icon-active",
+   "COLOR",
+   "#1d66de",
+   "#276fe5"
+  ],
+  [
+   "color/primary/button-primary-background-default",
+   "COLOR",
+   "#1d66de",
+   "#276fe5"
+  ],
+  [
+   "color/primary/button-primary-background-hover",
+   "COLOR",
+   "#134ed3",
+   "#3b82f6"
+  ],
+  [
+   "color/primary/button-primary-background-disabled",
+   "COLOR",
+   "#d2e0f8",
+   "#17325d"
+  ],
+  [
+   "color/primary/button-text-on-primary-default",
+   "COLOR",
+   "#ffffff",
+   "#ffffff"
+  ],
+  [
+   "color/primary/button-text-on-primary-disabled",
+   "COLOR",
+   "#a0b4d8",
+   "#2c5290"
+  ],
+  [
+   "color/secondary/button-secondary-background-default",
+   "COLOR",
+   "#f0f1f3",
+   "#2d3239"
+  ],
+  [
+   "color/secondary/button-secondary-background-hover",
+   "COLOR",
+   "#e4e5e8",
+   "#414a5f"
+  ],
+  [
+   "color/secondary/button-secondary-background-disabled",
+   "COLOR",
+   "#f0f1f3",
+   "#25282f"
+  ],
+  [
+   "color/secondary/button-secondary-border-default",
+   "COLOR",
+   "#f0f1f3",
+   "#2d3239"
+  ],
+  [
+   "color/secondary/button-secondary-border-hover",
+   "COLOR",
+   "#e4e5e8",
+   "#414a5f"
+  ],
+  [
+   "color/secondary/button-secondary-border-disabled",
+   "COLOR",
+   "#f0f1f3",
+   "#25282f"
+  ],
+  [
+   "color/secondary/button-text-on-secondary-default",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/secondary/button-text-on-secondary-hover",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/secondary/button-text-on-secondary-disabled",
+   "COLOR",
+   "#a7a7a7",
+   "#606672"
+  ],
+  [
+   "color/tertiary/button-tertiary-background-default",
+   "COLOR",
+   "#ffffff00",
+   "#ffffff00"
+  ],
+  [
+   "color/danger/button-danger-background-default",
+   "COLOR",
+   "#bf1044",
+   "#bf1044"
+  ],
+  [
+   "color/danger/button-danger-background-hover",
+   "COLOR",
+   "#ac0a30",
+   "#9c092b"
+  ],
+  [
+   "color/danger/button-danger-background-disabled",
+   "COLOR",
+   "#fed8e3",
+   "#46282c"
+  ],
+  [
+   "color/danger/button-text-on-danger-default",
+   "COLOR",
+   "#ffffff",
+   "#e4e5e8"
+  ],
+  [
+   "color/danger/button-text-on-danger-disabled",
+   "COLOR",
+   "#d692a7",
+   "#745857"
+  ],
+  [
+   "color/filter/filter-background-default",
+   "COLOR",
+   "#f0f1f3",
+   "#2d3239"
+  ],
+  [
+   "color/filter/filter-background-hover",
+   "COLOR",
+   "#e4e5e8",
+   "#414a5f"
+  ],
+  [
+   "color/filter/filter-background-disabled",
+   "COLOR",
+   "#f0f1f3",
+   "#25282f"
+  ],
+  [
+   "color/filter/filter-background-active",
+   "COLOR",
+   "#d6ebff",
+   "#17325d"
+  ],
+  [
+   "color/filter/filter-text-default",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/filter/filter-text-disabled",
+   "COLOR",
+   "#a7a7a7",
+   "#606672"
+  ],
+  [
+   "color/filter/filter-text-active",
+   "COLOR",
+   "#134ed3",
+   "#9ac0ff"
+  ],
+  [
+   "color/filter/filter-border-default",
+   "COLOR",
+   "#f0f1f3",
+   "#2d3239"
+  ],
+  [
+   "color/filter/filter-border-hover",
+   "COLOR",
+   "#e4e5e8",
+   "#414a5f"
+  ],
+  [
+   "color/filter/filter-border-disabled",
+   "COLOR",
+   "#f0f1f3",
+   "#25282f"
+  ],
+  [
+   "color/filter/filter-border-active",
+   "COLOR",
+   "#d6ebff",
+   "#17325d"
+  ],
+  [
+   "color/filter/filter-border-active-hover",
+   "COLOR",
+   "#e4e5e8",
+   "#414a5f"
+  ],
+  [
+   "color/tertiary/button-tertiary-background-hover",
+   "COLOR",
+   "#e4e5e8",
+   "#2f3138"
+  ],
+  [
+   "color/tertiary/button-tertiary-background-disabled",
+   "COLOR",
+   "#ffffff00",
+   "#ffffff00"
+  ],
+  [
+   "color/tertiary/button-text-on-tertiary-default",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/tertiary/button-text-on-tertiary-disabled",
+   "COLOR",
+   "#a7a7a7",
+   "#606672"
+  ],
+  [
+   "color/navigation/side-nav-background-default",
+   "COLOR",
+   "#edf1f9",
+   "#323742"
+  ],
+  [
+   "color/navigation/side-nav-background-hover",
+   "COLOR",
+   "#d8e2ec",
+   "#454b58"
+  ],
+  [
+   "color/loading-skeleton",
+   "COLOR",
+   "#edf1f9",
+   "#323742"
+  ],
+  [
+   "color/navigation/side-nav-background-active",
+   "COLOR",
+   "#d6ebff",
+   "#414a5f"
+  ],
+  [
+   "color/navigation/side-nav-background-subdued",
+   "COLOR",
+   "#f9fbff",
+   "#25282f"
+  ],
+  [
+   "color/navigation/secondary-side-nav-background-hover",
+   "COLOR",
+   "#edf1f9",
+   "#323742"
+  ],
+  [
+   "color/navigation/secondary-side-nav-background-active",
+   "COLOR",
+   "#d6ebff",
+   "#414a5f"
+  ],
+  [
+   "color/navigation/nav-text-default",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/tab/tab-background-default",
+   "COLOR",
+   "#f0f1f3",
+   "#2f3138"
+  ],
+  [
+   "color/tab/tab-background-hover",
+   "COLOR",
+   "#e4e5e8",
+   "#212329"
+  ],
+  [
+   "color/tab/tab-background-active",
+   "COLOR",
+   "#ffffff",
+   "#414a5f"
+  ],
+  [
+   "color/navigation/nav-text-active",
+   "COLOR",
+   "#1d66de",
+   "#9ac0ff"
+  ],
+  [
+   "color/navigation/nav-text-subdued",
+   "COLOR",
+   "#606672",
+   "#a7a7a7"
+  ],
+  [
+   "color/navigation/nav-text-disabled",
+   "COLOR",
+   "#a7a7a7",
+   "#606672"
+  ],
+  [
+   "color/navigation/nav-icon-default",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/navigation/nav-icon-active",
+   "COLOR",
+   "#1d66de",
+   "#9ac0ff"
+  ],
+  [
+   "color/navigation/nav-brand-icon-background-default",
+   "COLOR",
+   "#ffffff",
+   "#25282f"
+  ],
+  [
+   "color/navigation/nav-account-switcher-background-default",
+   "COLOR",
+   "#ffffff",
+   "#212329"
+  ],
+  [
+   "color/navigation/nav-account-switcher-background-hover",
+   "COLOR",
+   "#edf1f9",
+   "#2f3138"
+  ],
+  [
+   "color/navigation/nav-account-switcher-background-selected",
+   "COLOR",
+   "#edf1f9",
+   "#2f3138"
+  ],
+  [
+   "color/navigation/top-nav-background-default",
+   "COLOR",
+   "#edf1f9",
+   "#323742"
+  ],
+  [
+   "color/navigation/top-nav-background-hover",
+   "COLOR",
+   "#d8e2ec",
+   "#25282f"
+  ],
+  [
+   "color/navigation/nav-border-default",
+   "COLOR",
+   "#ffffff00",
+   "#ffffff00"
+  ],
+  [
+   "color/navigation/navigation partner/top-nav-partner-tab-active",
+   "COLOR",
+   "#1d66de",
+   "#9ac0ff"
+  ],
+  [
+   "color/navigation/navigation partner/top-nav-partner-tab-hover",
+   "COLOR",
+   "#d8e2ec",
+   "#25282f"
+  ],
+  [
+   "color/navigation/navigation partner/v2-nav-partner-background-default",
+   "COLOR",
+   "#ffffff",
+   "#ffffff"
+  ],
+  [
+   "color/navigation/navigation partner/v2-nav-partner-text-active",
+   "COLOR",
+   "#2d3e50",
+   "#2d3e50"
+  ],
+  [
+   "color/navigation/navigation partner/v2-nav-partner-text-subdued",
+   "COLOR",
+   "#6c7784",
+   "#6c7784"
+  ],
+  [
+   "color/navigation/navigation partner/v2-nav-partner-icon-background-default",
+   "COLOR",
+   "#ffffff",
+   "#ffffff"
+  ],
+  [
+   "color/navigation/navigation partner/v2-nav-partner-icon-background-hover",
+   "COLOR",
+   "#f2f3f4",
+   "#f2f3f4"
+  ],
+  [
+   "color/navigation/navigation partner/v2-nav-partner-switcher-background-selected",
+   "COLOR",
+   "#eaebed",
+   "#eaebed"
+  ],
+  [
+   "color/navigation/navigation partner/v2-nav-partner-switcher-background-hover",
+   "COLOR",
+   "#f2f3f4",
+   "#f2f3f4"
+  ],
+  [
+   "color/success/background-success",
+   "COLOR",
+   "#b6ffc9",
+   "#275143"
+  ],
+  [
+   "color/success/text-success",
+   "COLOR",
+   "#275143",
+   "#32d74b"
+  ],
+  [
+   "color/success/icon-success",
+   "COLOR",
+   "#20bc47",
+   "#32d74b"
+  ],
+  [
+   "color/success/border-success",
+   "COLOR",
+   "#20bc47",
+   "#32d74b"
+  ],
+  [
+   "color/critical/background-critical",
+   "COLOR",
+   "#fed8e3",
+   "#550d1e"
+  ],
+  [
+   "space/padding/button-padding-leftright-large",
+   "FLOAT",
+   24,
+   24
+  ],
+  [
+   "color/critical/text-critical",
+   "COLOR",
+   "#bf1044",
+   "#ff574d"
+  ],
+  [
+   "color/critical/text-critical-subdued",
+   "COLOR",
+   "#550d1e",
+   "#ff574d"
+  ],
+  [
+   "space/padding/button-padding-leftright-default",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "color/critical/icon-critical",
+   "COLOR",
+   "#bf1044",
+   "#ff574d"
+  ],
+  [
+   "space/padding/badge-padding-leftright",
+   "FLOAT",
+   12,
+   12
+  ],
+  [
+   "space/padding/input-padding-leftright",
+   "FLOAT",
+   12,
+   12
+  ],
+  [
+   "space/padding/input-padding-leftright-small",
+   "FLOAT",
+   4,
+   4
+  ],
+  [
+   "space/padding/selector-padding-default",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/padding/selector-padding-small",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/padding/tab-padding-topbottom",
+   "FLOAT",
+   4,
+   4
+  ],
+  [
+   "space/padding/tab-padding-leftright",
+   "FLOAT",
+   24,
+   24
+  ],
+  [
+   "space/padding/label-padding-leftright",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/padding/select-item-padding-topbottom",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/padding/select-item-padding-leftright-default",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/padding/select-item-padding-left-child",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/padding/menu-padding-topbottom",
+   "FLOAT",
+   0,
+   0
+  ],
+  [
+   "space/padding/menu-padding-leftright",
+   "FLOAT",
+   0,
+   0
+  ],
+  [
+   "space/padding/table-heading-padding-topbottom",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/padding/table-cell-padding-leftright-default",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/padding/table-cell-padding-leftright-large",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/padding/table-cell-padding-topbottom",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/padding/nav-item-primary-padding-left",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/padding/nav-item-secondary-padding-left",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/padding/nav-item-tertiary-padding-left",
+   "FLOAT",
+   48,
+   48
+  ],
+  [
+   "space/padding/nav-item-padding-right",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/padding/nav-padding-leftright",
+   "FLOAT",
+   12,
+   12
+  ],
+  [
+   "space/padding/nav-padding-topbottom",
+   "FLOAT",
+   12,
+   12
+  ],
+  [
+   "space/padding/card-padding",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/padding/dropdown-icon-alignment-padding",
+   "FLOAT",
+   3,
+   3
+  ],
+  [
+   "space/padding/alert-banner-padding-leftright-small",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/padding/alert-banner-padding-leftright-large",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/padding/alert-banner-padding-topbottom-small",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/padding/alert-banner-padding-topbottom-large",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/gap/gap-large",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/gap/gap-default",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/gap/gap-small",
+   "FLOAT",
+   4,
+   4
+  ],
+  [
+   "space/gap/gap-nav",
+   "FLOAT",
+   4,
+   4
+  ],
+  [
+   "space/gap/page-section-gap-default",
+   "FLOAT",
+   24,
+   24
+  ],
+  [
+   "space/radius/button-radius",
+   "FLOAT",
+   9999,
+   9999
+  ],
+  [
+   "color/critical/border-critical",
+   "COLOR",
+   "#bf1044",
+   "#ff574d"
+  ],
+  [
+   "color/critical/background-critical-subdued",
+   "COLOR",
+   "#fed8e3",
+   "#550d1e"
+  ],
+  [
+   "color/warning/background-warning",
+   "COLOR",
+   "#fff2cf",
+   "#655521"
+  ],
+  [
+   "color/warning/text-warning",
+   "COLOR",
+   "#655521",
+   "#ffe359"
+  ],
+  [
+   "color/warning/icon-warning",
+   "COLOR",
+   "#ecb41a",
+   "#ffe359"
+  ],
+  [
+   "color/warning/border-warning",
+   "COLOR",
+   "#ecb41a",
+   "#ffe359"
+  ],
+  [
+   "color/decorative/orange-decorative-background",
+   "COLOR",
+   "#ffd6a4",
+   "#59351b"
+  ],
+  [
+   "color/calendar/calendar-day-compare-background-selected",
+   "COLOR",
+   "#25282f",
+   "#e4e5e8"
+  ],
+  [
+   "color/calendar/calendar-day-compare-background-hover",
+   "COLOR",
+   "#f0f1f3",
+   "#2f3138"
+  ],
+  [
+   "color/decorative/orange-decorative-border",
+   "COLOR",
+   "#f56a0f",
+   "#ff9e0b"
+  ],
+  [
+   "color/decorative/orange-decorative-icon",
+   "COLOR",
+   "#f56a0f",
+   "#ff9e0b"
+  ],
+  [
+   "color/decorative/orange-decorative-text",
+   "COLOR",
+   "#59351b",
+   "#ff9e0b"
+  ],
+  [
+   "color/decorative/blue-decorative-background",
+   "COLOR",
+   "#e6f3ff",
+   "#17325d"
+  ],
+  [
+   "color/decorative/blue-decorative-border",
+   "COLOR",
+   "#1d66de",
+   "#1d66de"
+  ],
+  [
+   "color/decorative/blue-decorative-icon",
+   "COLOR",
+   "#1d66de",
+   "#9ac0ff"
+  ],
+  [
+   "color/decorative/blue-decorative-text",
+   "COLOR",
+   "#1d66de",
+   "#9ac0ff"
+  ],
+  [
+   "color/decorative/blue-decorative-text-subdued",
+   "COLOR",
+   "#17325d",
+   "#9ac0ff"
+  ],
+  [
+   "color/decorative/red-decorative",
+   "COLOR",
+   "#bf1044",
+   "#ff574d"
+  ],
+  [
+   "color/reporting/primary",
+   "COLOR",
+   "#1d66de",
+   "#56b5ff"
+  ],
+  [
+   "space/radius/badge-radius",
+   "FLOAT",
+   9999,
+   9999
+  ],
+  [
+   "color/reporting/secondary",
+   "COLOR",
+   "#d73184",
+   "#ff4ea6"
+  ],
+  [
+   "space/radius/input-radius",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/width/icon-button-width-large",
+   "FLOAT",
+   48,
+   48
+  ],
+  [
+   "space/radius/selector-radius",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "color/reporting/tertiary",
+   "COLOR",
+   "#ecb41a",
+   "#ecb41a"
+  ],
+  [
+   "space/radius/selector-icon-radius",
+   "FLOAT",
+   3,
+   3
+  ],
+  [
+   "space/radius/selector-condensed-radius",
+   "FLOAT",
+   9999,
+   9999
+  ],
+  [
+   "space/radius/checkbox-radius",
+   "FLOAT",
+   3,
+   3
+  ],
+  [
+   "space/radius/label-radius",
+   "FLOAT",
+   9999,
+   9999
+  ],
+  [
+   "space/radius/select-item-radius",
+   "FLOAT",
+   0,
+   0
+  ],
+  [
+   "space/radius/social-icons-radius",
+   "FLOAT",
+   9999,
+   9999
+  ],
+  [
+   "space/radius/avatar-square-radius",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/radius/avatar-radius",
+   "FLOAT",
+   9999,
+   9999
+  ],
+  [
+   "space/radius/pill-radius",
+   "FLOAT",
+   9999,
+   9999
+  ],
+  [
+   "space/radius/alert-banner-radius",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/radius/tooltip-radius",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/radius/menu-radius",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "space/width/icon-button-width-default",
+   "FLOAT",
+   40,
+   40
+  ],
+  [
+   "space/height/input-height-default",
+   "FLOAT",
+   40,
+   40
+  ],
+  [
+   "space/width/icon-button-width-small",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/width/input-width",
+   "FLOAT",
+   246,
+   246
+  ],
+  [
+   "space/width/selector-width",
+   "FLOAT",
+   246,
+   246
+  ],
+  [
+   "space/height/input-height-small",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/height/button-height-large",
+   "FLOAT",
+   48,
+   48
+  ],
+  [
+   "space/height/button-height-default",
+   "FLOAT",
+   40,
+   40
+  ],
+  [
+   "space/height/button-height-small",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/height/badge-height",
+   "FLOAT",
+   24,
+   24
+  ],
+  [
+   "space/height/label-height-default",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/height/label-height-small",
+   "FLOAT",
+   24,
+   24
+  ],
+  [
+   "space/height/select-item-height",
+   "FLOAT",
+   40,
+   40
+  ],
+  [
+   "space/height/nav-primary-item-height",
+   "FLOAT",
+   40,
+   40
+  ],
+  [
+   "space/height/nav-child-item-height",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/width/avatar-width-xs",
+   "FLOAT",
+   24,
+   24
+  ],
+  [
+   "space/width/avatar-width-s",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/width/avatar-width-m",
+   "FLOAT",
+   40,
+   40
+  ],
+  [
+   "space/width/avatar-width-l",
+   "FLOAT",
+   48,
+   48
+  ],
+  [
+   "space/width/avatar-width-xl",
+   "FLOAT",
+   64,
+   64
+  ],
+  [
+   "space/width/avatar-width-xxl",
+   "FLOAT",
+   80,
+   80
+  ],
+  [
+   "show-vnext-component",
+   "BOOLEAN",
+   true,
+   true
+  ],
+  [
+   "show-v2-component",
+   "BOOLEAN",
+   false,
+   false
+  ],
+  [
+   "space/width/empty-state-card-width",
+   "FLOAT",
+   516,
+   516
+  ],
+  [
+   "space/width/icon-width-xsmall",
+   "FLOAT",
+   10,
+   10
+  ],
+  [
+   "space/width/icon-width-small",
+   "FLOAT",
+   12,
+   12
+  ],
+  [
+   "space/width/icon-width-default",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/width/icon-width-large",
+   "FLOAT",
+   24,
+   24
+  ],
+  [
+   "space/width/icon-width-xlarge",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "space/height/icon-height-small",
+   "FLOAT",
+   12,
+   12
+  ],
+  [
+   "space/height/icon-height-default",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "space/height/icon-height-large",
+   "FLOAT",
+   24,
+   24
+  ],
+  [
+   "space/height/icon-height-xlarge",
+   "FLOAT",
+   32,
+   32
+  ],
+  [
+   "show-dark-mode-component",
+   "BOOLEAN",
+   false,
+   true
+  ],
+  [
+   "show-light-mode-component",
+   "BOOLEAN",
+   true,
+   false
+  ],
+  [
+   "grid/brand-expanded-1-column",
+   "FLOAT",
+   66,
+   66
+  ],
+  [
+   "grid/brand-collapsed-1-column",
+   "FLOAT",
+   86,
+   86
+  ],
+  [
+   "grid/partner-1-column",
+   "FLOAT",
+   92,
+   92
+  ],
+  [
+   "grid/checklist-1-column",
+   "FLOAT",
+   58,
+   58
+  ],
+  [
+   "grid/tablet-1-column",
+   "FLOAT",
+   67,
+   67
+  ],
+  [
+   "grid/mobile-1-column",
+   "FLOAT",
+   69,
+   69
+  ],
+  [
+   "color/ai/background-ai-purple",
+   "COLOR",
+   "#ebebfa",
+   "#252350"
+  ],
+  [
+   "color/ai/background-ai-green",
+   "COLOR",
+   "#e3f8f2",
+   "#153c3b"
+  ],
+  [
+   "color/ai/text-ai-default",
+   "COLOR",
+   "#625df5",
+   "#a9a6ff"
+  ],
+  [
+   "color/ai/icon-ai-default",
+   "COLOR",
+   "#625df5",
+   "#a9a6ff"
+  ],
+  [
+   "color/ai/icon-ai-subdued",
+   "COLOR",
+   "#757575",
+   "#a7a7a7"
+  ],
+  [
+   "color/ai/dropshadow-purple",
+   "COLOR",
+   "#625df526",
+   "#3e39e126"
+  ],
+  [
+   "color/ai/dropshadow-green",
+   "COLOR",
+   "#06d1a326",
+   "#0ee0a226"
+  ],
+  [
+   "color/ai/gradient-purple",
+   "COLOR",
+   "#625df5",
+   "#a9a6ff"
+  ],
+  [
+   "color/ai/gradient-green",
+   "COLOR",
+   "#06d1a3",
+   "#70dfbe"
+  ],
+  [
+   "space/radius/card-radius",
+   "FLOAT",
+   8,
+   8
+  ],
+  [
+   "color/decorative/cool-gradient-color-1",
+   "COLOR",
+   "#2378ce",
+   "#56b5ff"
+  ],
+  [
+   "color/decorative/cool-gradient-color-2",
+   "COLOR",
+   "#d73184",
+   "#ff4ea6"
+  ],
+  [
+   "color/decorative/warm-gradient-color-1",
+   "COLOR",
+   "#f77300",
+   "#f77300"
+  ],
+  [
+   "color/decorative/warm-gradient-color-2",
+   "COLOR",
+   "#eb0987",
+   "#eb0987"
+  ],
+  [
+   "space/radius/button-focus-border-radius",
+   "FLOAT",
+   9999,
+   9999
+  ],
+  [
+   "space/radius/input-focus-border-radius",
+   "FLOAT",
+   10,
+   10
+  ],
+  [
+   "space/radius/page-radius",
+   "FLOAT",
+   16,
+   16
+  ]
+ ],
+ "screen": [
+  [
+   "typography/font size/display-title",
+   "FLOAT",
+   40,
+   32
+  ],
+  [
+   "typography/font size/display-text",
+   "FLOAT",
+   24,
+   26
+  ],
+  [
+   "typography/font size/header",
+   "FLOAT",
+   24,
+   26
+  ],
+  [
+   "typography/font size/subheader",
+   "FLOAT",
+   18,
+   22
+  ],
+  [
+   "typography/font size/wizard-header",
+   "FLOAT",
+   32,
+   26
+  ],
+  [
+   "typography/font size/wizard-subheader",
+   "FLOAT",
+   22,
+   22
+  ],
+  [
+   "typography/font size/metric",
+   "FLOAT",
+   26,
+   24
+  ],
+  [
+   "typography/font size/field-label",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "typography/font size/secondary-field-label",
+   "FLOAT",
+   14,
+   14
+  ],
+  [
+   "typography/font size/regular-text",
+   "FLOAT",
+   14,
+   16
+  ],
+  [
+   "typography/font size/description-text",
+   "FLOAT",
+   14,
+   16
+  ],
+  [
+   "typography/font size/text-link",
+   "FLOAT",
+   14,
+   16
+  ],
+  [
+   "typography/font size/ghost-text",
+   "FLOAT",
+   14,
+   16
+  ],
+  [
+   "typography/font size/help-text",
+   "FLOAT",
+   12,
+   14
+  ],
+  [
+   "typography/font size/table-first-column",
+   "FLOAT",
+   12,
+   14
+  ],
+  [
+   "typography/font size/table-subtext",
+   "FLOAT",
+   10,
+   12
+  ],
+  [
+   "typography/font size/html-code",
+   "FLOAT",
+   14,
+   16
+  ],
+  [
+   "typography/line height/display-title",
+   "FLOAT",
+   52,
+   40
+  ],
+  [
+   "typography/line height/display-text",
+   "FLOAT",
+   33,
+   30
+  ],
+  [
+   "typography/line height/header",
+   "FLOAT",
+   33,
+   30
+  ],
+  [
+   "typography/line height/subheader",
+   "FLOAT",
+   23,
+   23
+  ],
+  [
+   "typography/line height/wizard-header",
+   "FLOAT",
+   40,
+   30
+  ],
+  [
+   "typography/line height/wizard-subheader",
+   "FLOAT",
+   30,
+   33
+  ],
+  [
+   "typography/line height/metric",
+   "FLOAT",
+   33,
+   33
+  ],
+  [
+   "typography/line height/field-label",
+   "FLOAT",
+   20,
+   20
+  ],
+  [
+   "typography/line height/secondary-field-label",
+   "FLOAT",
+   18,
+   18
+  ],
+  [
+   "typography/line height/regular-text",
+   "FLOAT",
+   18,
+   20
+  ],
+  [
+   "typography/line height/description-text",
+   "FLOAT",
+   18,
+   20
+  ],
+  [
+   "typography/line height/text-link",
+   "FLOAT",
+   18,
+   20
+  ],
+  [
+   "typography/line height/ghost-text",
+   "FLOAT",
+   18,
+   20
+  ],
+  [
+   "typography/line height/help-text",
+   "FLOAT",
+   15,
+   18
+  ],
+  [
+   "typography/line height/table-first-column",
+   "FLOAT",
+   15,
+   18
+  ],
+  [
+   "typography/line height/table-subtext",
+   "FLOAT",
+   13,
+   15
+  ],
+  [
+   "typography/line height/html-code",
+   "FLOAT",
+   18,
+   20
+  ],
+  [
+   "show-mobile-component",
+   "BOOLEAN",
+   false,
+   true
+  ],
+  [
+   "show-desktop-component",
+   "BOOLEAN",
+   true,
+   false
+  ],
+  [
+   "width/screen-width",
+   "FLOAT",
+   1440,
+   375
+  ],
+  [
+   "width/page-width-web-brand-nav-expanded",
+   "FLOAT",
+   1124,
+   375
+  ],
+  [
+   "width/page-width-web-brand-nav-collapsed",
+   "FLOAT",
+   1376,
+   375
+  ],
+  [
+   "width/page-width-partner",
+   "FLOAT",
+   1440,
+   375
+  ],
+  [
+   "width/checklist-content-page-width",
+   "FLOAT",
+   1056,
+   375
+  ],
+  [
+   "padding/page-padding",
+   "FLOAT",
+   32,
+   16
+  ],
+  [
+   "padding/checklist-background-padding",
+   "FLOAT",
+   32,
+   0
+  ],
+  [
+   "typography/font weight/regular",
+   "STRING",
+   "Regular",
+   "Regular"
+  ],
+  [
+   "padding/dashboard-card-padding",
+   "FLOAT",
+   16,
+   16
+  ],
+  [
+   "typography/font weight/semibold",
+   "STRING",
+   "SemiBold",
+   "SemiBold"
+  ],
+  [
+   "typography/font weight/bold",
+   "STRING",
+   "Bold",
+   "Bold"
+  ],
+  [
+   "screen-size-variant-controller",
+   "STRING",
+   "Desktop",
+   "Mobile"
+  ],
+  [
+   "size-touch-target-min",
+   "FLOAT",
+   40,
+   44
+  ]
+ ],
+ "primitives": [
+  [
+   "color/red/vnext blush red",
+   "COLOR",
+   "#fed8e3"
+  ],
+  [
+   "color/brand/vnext impact red",
+   "COLOR",
+   "#e81515"
+  ],
+  [
+   "color/brand/vnext impact black",
+   "COLOR",
+   "#161414"
+  ],
+  [
+   "color/red/vnext raspberry red",
+   "COLOR",
+   "#d692a7"
+  ],
+  [
+   "color/brand/vnext impact gray",
+   "COLOR",
+   "#e8dfd6"
+  ],
+  [
+   "color/red/vnext scarlet red",
+   "COLOR",
+   "#ff574d"
+  ],
+  [
+   "color/brand/vnext impact pure black",
+   "COLOR",
+   "#000000"
+  ],
+  [
+   "color/brand/vnext impact pure white",
+   "COLOR",
+   "#ffffff"
+  ],
+  [
+   "color/brand/vnext impact white",
+   "COLOR",
+   "#faf4ee"
+  ],
+  [
+   "color/red/vnext red",
+   "COLOR",
+   "#bf1044"
+  ],
+  [
+   "color/red/vnext inferno red",
+   "COLOR",
+   "#ac0a30"
+  ],
+  [
+   "color/red/vnext garnet red",
+   "COLOR",
+   "#9c092b"
+  ],
+  [
+   "color/red/vnext darker red",
+   "COLOR",
+   "#550d1e"
+  ],
+  [
+   "color/red/vnext merlot red",
+   "COLOR",
+   "#46282c"
+  ],
+  [
+   "color/red/vnext terra red",
+   "COLOR",
+   "#745857"
+  ],
+  [
+   "color/orange/vnext orange",
+   "COLOR",
+   "#f56a0f"
+  ],
+  [
+   "color/orange/vnext light orange",
+   "COLOR",
+   "#ffd6a4"
+  ],
+  [
+   "color/orange/vnext darker orange",
+   "COLOR",
+   "#59351b"
+  ],
+  [
+   "color/orange/vnext tangerine orange",
+   "COLOR",
+   "#ff9e0b"
+  ],
+  [
+   "color/yellow/vnext yellow",
+   "COLOR",
+   "#ecb41a"
+  ],
+  [
+   "color/yellow/vnext pastel yellow",
+   "COLOR",
+   "#fff2cf"
+  ],
+  [
+   "color/yellow/vnext darker yellow",
+   "COLOR",
+   "#655521"
+  ],
+  [
+   "color/yellow/vnext lemon yellow",
+   "COLOR",
+   "#ffe359"
+  ],
+  [
+   "color/blue/vnext space blue",
+   "COLOR",
+   "#17325d"
+  ],
+  [
+   "color/green/vnext green",
+   "COLOR",
+   "#20bc47"
+  ],
+  [
+   "color/green/vnext light green",
+   "COLOR",
+   "#b6ffc9"
+  ],
+  [
+   "color/blue/vnext heritage blue",
+   "COLOR",
+   "#2c5290"
+  ],
+  [
+   "color/green/vnext darker green",
+   "COLOR",
+   "#275143"
+  ],
+  [
+   "color/blue/vnext royal cobalt",
+   "COLOR",
+   "#134ed3"
+  ],
+  [
+   "color/green/vnext lime green",
+   "COLOR",
+   "#32d74b"
+  ],
+  [
+   "color/blue/vnext electric blue",
+   "COLOR",
+   "#1d66de"
+  ],
+  [
+   "color/pink/vnext pink",
+   "COLOR",
+   "#e6017e"
+  ],
+  [
+   "color/pink/vnext lighter pink",
+   "COLOR",
+   "#f51f94"
+  ],
+  [
+   "color/pink/vnext pastel pink",
+   "COLOR",
+   "#ffe2f2"
+  ],
+  [
+   "color/gray/vnext black",
+   "COLOR",
+   "#18191d"
+  ],
+  [
+   "color/gray/vnext midnight black",
+   "COLOR",
+   "#212329"
+  ],
+  [
+   "color/gray/vnext onyx black",
+   "COLOR",
+   "#25282f"
+  ],
+  [
+   "color/gray/vnext oil black",
+   "COLOR",
+   "#2f3138"
+  ],
+  [
+   "color/gray/vnext coal gray",
+   "COLOR",
+   "#2d3239"
+  ],
+  [
+   "color/gray/vnext graphite gray",
+   "COLOR",
+   "#323742"
+  ],
+  [
+   "color/gray/vnext slate gray",
+   "COLOR",
+   "#414a5f"
+  ],
+  [
+   "color/gray/vnext shadow gray",
+   "COLOR",
+   "#454b58"
+  ],
+  [
+   "color/gray/vnext carbon gray",
+   "COLOR",
+   "#606672"
+  ],
+  [
+   "color/gray/vnext steel gray",
+   "COLOR",
+   "#757575"
+  ],
+  [
+   "color/gray/vnext ash gray",
+   "COLOR",
+   "#8a959d"
+  ],
+  [
+   "color/gray/vnext gray",
+   "COLOR",
+   "#a7a7a7"
+  ],
+  [
+   "color/gray/vnext serenity gray",
+   "COLOR",
+   "#c7d3dc"
+  ],
+  [
+   "color/gray/vnext soft gray",
+   "COLOR",
+   "#e4e5e8"
+  ],
+  [
+   "color/gray/vnext medium gray",
+   "COLOR",
+   "#edf1f9"
+  ],
+  [
+   "color/gray/vnext flash gray",
+   "COLOR",
+   "#f0f1f3"
+  ],
+  [
+   "color/gray/vnext light gray",
+   "COLOR",
+   "#f9fbff"
+  ],
+  [
+   "color/gray/vnext white",
+   "COLOR",
+   "#ffffff"
+  ],
+  [
+   "color/gray/vnext transparent",
+   "COLOR",
+   "#ffffff00"
+  ],
+  [
+   "color/gray/vnext transparent black",
+   "COLOR",
+   "#18191d00"
+  ],
+  [
+   "spacing/vnext-space-0",
+   "FLOAT",
+   0
+  ],
+  [
+   "spacing/vnext-space-3",
+   "FLOAT",
+   3
+  ],
+  [
+   "color/gray/vnext translucent light gray",
+   "COLOR",
+   "#00000033"
+  ],
+  [
+   "color/vnext warm gradient (color 1)",
+   "COLOR",
+   "#f77300"
+  ],
+  [
+   "color/gray/vnext translucent dark gray",
+   "COLOR",
+   "#000000b2"
+  ],
+  [
+   "color/vnext warm gradient (color 2)",
+   "COLOR",
+   "#eb0987"
+  ],
+  [
+   "spacing/vnext-space-4",
+   "FLOAT",
+   4
+  ],
+  [
+   "spacing/vnext-space-8",
+   "FLOAT",
+   8
+  ],
+  [
+   "spacing/vnext-space-10",
+   "FLOAT",
+   10
+  ],
+  [
+   "spacing/vnext-space-12",
+   "FLOAT",
+   12
+  ],
+  [
+   "spacing/vnext-space-16",
+   "FLOAT",
+   16
+  ],
+  [
+   "color/vnext cool gradient (color 1)",
+   "COLOR",
+   "#2378ce"
+  ],
+  [
+   "spacing/vnext-space-24",
+   "FLOAT",
+   24
+  ],
+  [
+   "color/vnext cool gradient (color 2)",
+   "COLOR",
+   "#d73184"
+  ],
+  [
+   "color/vnext dark mode cool gradient (color 1)",
+   "COLOR",
+   "#56b5ff"
+  ],
+  [
+   "color/vnext dark mode cool gradient (color 2)",
+   "COLOR",
+   "#ff4ea6"
+  ],
+  [
+   "spacing/vnext-space-32",
+   "FLOAT",
+   32
+  ],
+  [
+   "spacing/vnext-space-40",
+   "FLOAT",
+   40
+  ],
+  [
+   "color/ai/ai pale purple",
+   "COLOR",
+   "#ebebfa"
+  ],
+  [
+   "color/ai/ai light purple",
+   "COLOR",
+   "#a9a6ff"
+  ],
+  [
+   "color/ai/ai purple",
+   "COLOR",
+   "#625df5"
+  ],
+  [
+   "color/ai/ai dark purple",
+   "COLOR",
+   "#252350"
+  ],
+  [
+   "color/ai/ai translucent purple",
+   "COLOR",
+   "#625df526"
+  ],
+  [
+   "color/ai/ai translucent dark purple",
+   "COLOR",
+   "#3e39e126"
+  ],
+  [
+   "color/ai/ai pale green",
+   "COLOR",
+   "#e3f8f2"
+  ],
+  [
+   "color/ai/ai light green",
+   "COLOR",
+   "#70dfbe"
+  ],
+  [
+   "color/ai/ai green",
+   "COLOR",
+   "#06d1a3"
+  ],
+  [
+   "color/ai/ai dark green",
+   "COLOR",
+   "#153c3b"
+  ],
+  [
+   "color/ai/ai translucent light green",
+   "COLOR",
+   "#0ee0a226"
+  ],
+  [
+   "color/ai/ai translucent green",
+   "COLOR",
+   "#06d1a326"
+  ],
+  [
+   "spacing/vnext-space-48",
+   "FLOAT",
+   48
+  ],
+  [
+   "spacing/vnext-space-64",
+   "FLOAT",
+   64
+  ],
+  [
+   "size/vnext-size-80",
+   "FLOAT",
+   80
+  ],
+  [
+   "spacing/vnext-space-9999",
+   "FLOAT",
+   9999
+  ],
+  [
+   "size/vnext-size-64",
+   "FLOAT",
+   64
+  ],
+  [
+   "size/vnext-size-48",
+   "FLOAT",
+   48
+  ],
+  [
+   "size/vnext-size-44",
+   "FLOAT",
+   44
+  ],
+  [
+   "size/vnext-size-40",
+   "FLOAT",
+   40
+  ],
+  [
+   "size/vnext-size-32",
+   "FLOAT",
+   32
+  ],
+  [
+   "size/vnext-size-24",
+   "FLOAT",
+   24
+  ],
+  [
+   "size/vnext-size-16",
+   "FLOAT",
+   16
+  ],
+  [
+   "size/vnext-size-12",
+   "FLOAT",
+   12
+  ],
+  [
+   "size/vnext-size-10",
+   "FLOAT",
+   10
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-grid-1-column",
+   "FLOAT",
+   66
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-grid-2-columns",
+   "FLOAT",
+   156
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-grid-3-columns",
+   "FLOAT",
+   246
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-grid-4-columns",
+   "FLOAT",
+   336
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-grid-5-columns",
+   "FLOAT",
+   426
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-grid-6-columns",
+   "FLOAT",
+   516
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-grid-9-columns",
+   "FLOAT",
+   786
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-12-columns",
+   "FLOAT",
+   1044
+  ],
+  [
+   "grid columns/brand expanded grid/vnext-grid-brand-expanded-total-width",
+   "FLOAT",
+   1116
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-grid-1-column",
+   "FLOAT",
+   86
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-grid-2-columns",
+   "FLOAT",
+   196
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-grid-3-columns",
+   "FLOAT",
+   306
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-grid-4-columns",
+   "FLOAT",
+   416
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-grid-5-columns",
+   "FLOAT",
+   526
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-grid-6-columns",
+   "FLOAT",
+   636
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-grid-9-columns",
+   "FLOAT",
+   966
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-grid-12-columns",
+   "FLOAT",
+   1296
+  ],
+  [
+   "grid columns/brand collapsed grid/vnext-grid-brand-collapsed-total-width",
+   "FLOAT",
+   1368
+  ],
+  [
+   "grid columns/checklist grid/vnext-grid-checklist-total-width",
+   "FLOAT",
+   1026
+  ],
+  [
+   "grid columns/checklist grid/vnext-grid-checklist-1-column",
+   "FLOAT",
+   58
+  ],
+  [
+   "grid columns/partner grid/vnext-grid-partner-total-width",
+   "FLOAT",
+   1424
+  ],
+  [
+   "grid columns/partner grid/vnext-grid-partner-1-column",
+   "FLOAT",
+   92
+  ],
+  [
+   "grid columns/tablet grid/vnext-grid-tablet-total-width",
+   "FLOAT",
+   768
+  ],
+  [
+   "grid columns/tablet grid/vnext-grid-tablet-1-column",
+   "FLOAT",
+   67
+  ],
+  [
+   "grid columns/mobile grid/vnext-grid-mobile-total-width",
+   "FLOAT",
+   375
+  ],
+  [
+   "font family/body",
+   "STRING",
+   "Sarabun"
+  ],
+  [
+   "font family/html",
+   "STRING",
+   "Roboto Mono"
+  ],
+  [
+   "grid columns/mobile grid/vnext-grid-mobile-1-column",
+   "FLOAT",
+   69
+  ],
+  [
+   "color/social/vnext facebook",
+   "COLOR",
+   "#1877f2"
+  ],
+  [
+   "color/social/vnext youtube",
+   "COLOR",
+   "#f51c0d"
+  ],
+  [
+   "color/social/vnext twitter",
+   "COLOR",
+   "#000000"
+  ],
+  [
+   "color/social/vnext tiktok",
+   "COLOR",
+   "#000000"
+  ],
+  [
+   "color/social/vnext linkedin",
+   "COLOR",
+   "#2867b2"
+  ],
+  [
+   "color/social/vnext twitch",
+   "COLOR",
+   "#9146ff"
+  ],
+  [
+   "color/social/vnext snapchat",
+   "COLOR",
+   "#fffc00"
+  ],
+  [
+   "color/social/vnext pinterest",
+   "COLOR",
+   "#f0002a"
+  ],
+  [
+   "color/social/vnext whatsapp",
+   "COLOR",
+   "#25d366"
+  ],
+  [
+   "color/social/vnext line",
+   "COLOR",
+   "#06c755"
+  ],
+  [
+   "color/social/vnext wechat",
+   "COLOR",
+   "#7bb32e"
+  ],
+  [
+   "color/social/vnext bestbuy",
+   "COLOR",
+   "#0046be"
+  ],
+  [
+   "grid columns/vnext-grid-desktop-total-width",
+   "FLOAT",
+   1440
+  ],
+  [
+   "color/blue/vnext brisk blue",
+   "COLOR",
+   "#276fe5"
+  ],
+  [
+   "color/blue/vnext bolt blue",
+   "COLOR",
+   "#3b82f6"
+  ],
+  [
+   "color/blue/vnext light blue",
+   "COLOR",
+   "#9ac0ff"
+  ],
+  [
+   "color/blue/vnext periwinkle blue",
+   "COLOR",
+   "#a0b4d8"
+  ],
+  [
+   "color/blue/vnext frost blue",
+   "COLOR",
+   "#d2e0f8"
+  ],
+  [
+   "color/blue/vnext cloud blue",
+   "COLOR",
+   "#d6ebff"
+  ],
+  [
+   "color/blue/vnext pastel blue",
+   "COLOR",
+   "#e6f3ff"
+  ],
+  [
+   "color/blue/vnext arctic blue",
+   "COLOR",
+   "#d8e2ec"
+  ],
+  [
+   "color/blue/vnext ice blue",
+   "COLOR",
+   "#e0e9f0"
+  ]
+ ],
+ "textStyles": [
+  {
+   "name": "Display Title",
+   "family": "Sarabun",
+   "style": "Bold",
+   "size": 40,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 52
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Display Text",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 24,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 33
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Header",
+   "family": "Sarabun",
+   "style": "Bold",
+   "size": 24,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 33
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "TITLE",
+   "td": "NONE"
+  },
+  {
+   "name": "Subheader",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 18,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 23
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Wizard Header",
+   "family": "Sarabun",
+   "style": "Bold",
+   "size": 32,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Wizard Subheader",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 22,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 30
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Metric",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 26,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 33
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Field Label",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 16,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Description Text",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Secondary Field Label",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Regular Text",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Regular Text Link",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "UNDERLINE"
+  },
+  {
+   "name": "Small Text Link",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 12,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 15
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "UNDERLINE"
+  },
+  {
+   "name": "Ghost Text",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Help Text",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 12,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 15
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Table (1st column)",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 12,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 15
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Table Subtext",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 10,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 13
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "HTML Code",
+   "family": "Roboto Mono",
+   "style": "Regular",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Header",
+   "family": "Sarabun",
+   "style": "Bold",
+   "size": 16,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "TITLE",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Header Placeholder",
+   "family": "Sarabun",
+   "style": "Italic",
+   "size": 16,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "UPPER",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Axis Label",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 11,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Legend Label",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 12,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Legend Label Subtext",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 9,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Table Column Header",
+   "family": "Sarabun",
+   "style": "Bold",
+   "size": 13,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Regular Text",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 13,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Subtext",
+   "family": "Sarabun",
+   "style": "Regular",
+   "size": 11,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "NONE"
+  },
+  {
+   "name": "Reporting/Text Link",
+   "family": "Sarabun",
+   "style": "SemiBold",
+   "size": 13,
+   "lh": {
+    "unit": "AUTO"
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "tc": "ORIGINAL",
+   "td": "UNDERLINE"
+  }
+ ]
+}

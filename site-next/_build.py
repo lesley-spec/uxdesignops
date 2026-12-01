@@ -39,6 +39,7 @@ NAV = [
         ("space", "Space", "styles/space/index.html", True),
         ("primitives", "Primitives", "styles/primitives/index.html", True),
         ("layout", "Layout", "styles/layout/index.html", True),
+        ("designmd", "Design MD", "styles/design-md/index.html", True),
     ]),
 ]
 
@@ -61,6 +62,7 @@ DEPTH = {
     "research": 1,
     "library": 1,
     "library-add": 2,
+    "designmd": 2,
 }
 
 def install_prompt(project_dir, global_dir):
@@ -1435,6 +1437,10 @@ PAGES["research"] = dict(
     toc=[],
     href="research/index.html",
     body="""
+<section class="section" id="studies">
+  <h2>Study summaries</h2>
+  <p>Summaries of the Dovetail studies (personas, partner and brand experience, Ask Impact, and the Impact MCP) are kept in the UX context library. They are still under review, so they are linked here rather than copied. <a href="https://github.com/ImpactInc/impact-ux-context-library/blob/main/context/research/research-index.md">Open the research index</a> or <a href="https://github.com/ImpactInc/impact-ux-context-library/tree/main/context/research/studies">browse the study summaries</a> on GitHub.</p>
+</section>
 <section class="section" id="findings">
   <p class="snapshot">PostHog 23 · Pendo 150 saved of 275 counted · Dovetail 1,576 · Outset 53.</p>
   <form class="research-bar" id="research-filters" role="search">
@@ -1570,6 +1576,61 @@ Finding: [one line]</code></pre></article>
 </section>
 """,
 )
+
+_dm_dir = ROOT / "styles" / "design-md"
+_dm = json.loads((_dm_dir / "tokens.json").read_text()) if (_dm_dir / "tokens.json").exists() else None
+if _dm:
+    _dm_meta = _dm["meta"]
+    _dm_colors = sum(1 for t in _dm["tokens"] if t["type"] == "COLOR")
+    _dm_facts = (
+        f'{len(_dm["tokens"])} design tokens ({_dm_colors} colors), {len(_dm["screen"])} Screen Size tokens, '
+        f'{len(_dm["textStyles"])} text styles, and {len(_dm["primitives"])} primitives'
+    )
+    PAGES["designmd"] = dict(
+        title="Design MD",
+        kicker="Design tokens",
+        lede="One file with every VNext token, the text styles, and the Partner and Brand layout. Download it, or put it into a prototype shell.",
+        toc=[("download", "Download"), ("inside", "What is inside"), ("shell", "Use it in a shell"), ("source", "Source")],
+        href="styles/design-md/index.html",
+        body=f"""
+<section class="section" id="download">
+  <h2>Download</h2>
+  <div class="split">
+    <article class="card"><h3>DESIGN.md</h3><p>The full reference, Partner and Brand together.</p><p><a href="DESIGN.md" download>Download DESIGN.md</a></p></article>
+    <article class="card"><h3>DESIGN.partner.md</h3><p>The same file with Partner as the active product.</p><p><a href="DESIGN.partner.md" download>Download DESIGN.partner.md</a></p></article>
+    <article class="card"><h3>DESIGN.brand.md</h3><p>The same file with Brand as the active product.</p><p><a href="DESIGN.brand.md" download>Download DESIGN.brand.md</a></p></article>
+    <article class="card"><h3>tokens.css</h3><p>CSS variables, text style classes, and product layout.</p><p><a href="tokens.css" download>Download tokens.css</a></p></article>
+    <article class="card"><h3>tokens.json</h3><p>Every token with its Figma name, CSS name, and values.</p><p><a href="tokens.json" download>Download tokens.json</a></p></article>
+  </div>
+</section>
+<section class="section" id="inside">
+  <h2>What is inside</h2>
+  <p>{_dm_facts}. Colors have a light and a dark value. Only VNext Light and VNext Dark are used; the V2 mode in the Figma file is left out.</p>
+  <ul>
+    <li><strong>Colors</strong> grouped by use, each with its CSS variable.</li>
+    <li><strong>Text styles</strong> with weight, desktop size and line height, and mobile size and line height, plus a class for each.</li>
+    <li><strong>Spacing, radius, and component sizes</strong> as named variables.</li>
+    <li><strong>Partner and Brand layout</strong>: page width and grid column for each product.</li>
+    <li><strong>Rules</strong> for building: bind the variable, apply a text style by class, and flag a missing token instead of inventing one.</li>
+    <li><strong>Known gaps</strong>, including that Styleguide V2 does not define a mobile breakpoint.</li>
+  </ul>
+</section>
+<section class="section" id="shell">
+  <h2>Use it in a shell</h2>
+  <ol>
+    <li>Run <code>python3 scripts/apply_design_to_shell.py --product partner --target /path/to/PartnerUI-shell</code>. For Brand, use <code>--product brand</code> and the Brand shell folder.</li>
+    <li>Import <code>vnext-tokens.css</code> once, after the shell's own theme, so the Styleguide values win where names match.</li>
+    <li>Set <code>data-product="partner"</code> or <code>data-product="brand"</code> on the root element.</li>
+    <li>Add <code>class="dark"</code> for dark mode and <code>data-screen="mobile"</code> for mobile values.</li>
+  </ol>
+  <p>The script copies two files into the shell and does not edit the shell's own theme.</p>
+</section>
+<section class="section" id="source">
+  <h2>Source</h2>
+  <p><a href="{_dm_meta["figma_url"]}">{_dm_meta["figma_file"]}</a> in Figma, read {_dm_meta["extracted"]}. These files are generated from that read and are not edited by hand. Refresh steps are in <code>scripts/design/README.md</code> in the <a href="https://github.com/lesley-spec/uxdesignops">uxdesignops repo</a>.</p>
+</section>
+""",
+    )
 
 NAV_HREF = {k: h for _, items in NAV for k, _, h, _ in items}
 
